@@ -3,24 +3,24 @@
  <?php
 $arr = array("Apple", "Banana", "Mango");
 
-echo "Original Array:\n";
+echo "Original Array:<br>";
 print_r($arr);
 
-echo "\nCount: " . count($arr);
+echo "<br>Count: " . count($arr);
 
 array_push($arr, "Orange");
-echo "\nAfter Push:\n";
+echo "<br>After Push:<br>";
 print_r($arr);
 
 array_pop($arr);
-echo "\nAfter Pop:\n";
+echo "<br>After Pop:<br>";
 print_r($arr);
 
 sort($arr);
-echo "\nAfter Sort:\n";
+echo "<br>After Sort:<br>";
 print_r($arr);
 
 $rev = array_reverse($arr);
-echo "\nReversed Array:\n";
+echo "<br>Reversed Array:<br>";
 print_r($rev);
 ?>

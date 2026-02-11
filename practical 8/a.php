@@ -13,6 +13,6 @@ for ($i = 1; $i <= 5; $i++) {
         else
             echo "1 ";
     }
-    echo "\n";
+    echo "<br>";
 }
 ?>
